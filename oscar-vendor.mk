@@ -714,12 +714,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/oscar/proprietary/vendor/etc/init/ipa_fws.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ipa_fws.rc \
     vendor/oneplus/oscar/proprietary/vendor/etc/libnfc-nci.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nci.conf \
     vendor/oneplus/oscar/proprietary/vendor/etc/libnfc-nxp.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nxp.conf \
-    vendor/oneplus/oscar/proprietary/vendor/firmware/a615_zap.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/a615_zap.b00 \
-    vendor/oneplus/oscar/proprietary/vendor/firmware/a615_zap.b01:$(TARGET_COPY_OUT_VENDOR)/firmware/a615_zap.b01 \
-    vendor/oneplus/oscar/proprietary/vendor/firmware/a615_zap.b02:$(TARGET_COPY_OUT_VENDOR)/firmware/a615_zap.b02 \
-    vendor/oneplus/oscar/proprietary/vendor/firmware/a615_zap.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/a615_zap.elf \
-    vendor/oneplus/oscar/proprietary/vendor/firmware/a615_zap.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/a615_zap.mdt \
-    vendor/oneplus/oscar/proprietary/vendor/firmware/a619_gmu.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/a619_gmu.bin \
     vendor/oneplus/oscar/proprietary/vendor/firmware/a630_sqe.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/a630_sqe.fw \
     vendor/oneplus/oscar/proprietary/vendor/firmware/evass.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b00 \
     vendor/oneplus/oscar/proprietary/vendor/firmware/evass.b01:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b01 \
@@ -743,6 +737,11 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/oscar/proprietary/vendor/firmware/evass.b19:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b19 \
     vendor/oneplus/oscar/proprietary/vendor/firmware/evass.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.mbn \
     vendor/oneplus/oscar/proprietary/vendor/firmware/evass.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.mdt \
+    vendor/oneplus/oscar/proprietary/vendor/firmware/gen6_3_25_0_zap.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/gen6_3_25_0_zap.b00 \
+    vendor/oneplus/oscar/proprietary/vendor/firmware/gen6_3_25_0_zap.b01:$(TARGET_COPY_OUT_VENDOR)/firmware/gen6_3_25_0_zap.b01 \
+    vendor/oneplus/oscar/proprietary/vendor/firmware/gen6_3_25_0_zap.b02:$(TARGET_COPY_OUT_VENDOR)/firmware/gen6_3_25_0_zap.b02 \
+    vendor/oneplus/oscar/proprietary/vendor/firmware/gen6_3_25_0_zap.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/gen6_3_25_0_zap.elf \
+    vendor/oneplus/oscar/proprietary/vendor/firmware/gen6_3_25_0_zap.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/gen6_3_25_0_zap.mdt \
     vendor/oneplus/oscar/proprietary/vendor/firmware/ipa_fws.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/ipa_fws.b00 \
     vendor/oneplus/oscar/proprietary/vendor/firmware/ipa_fws.b01:$(TARGET_COPY_OUT_VENDOR)/firmware/ipa_fws.b01 \
     vendor/oneplus/oscar/proprietary/vendor/firmware/ipa_fws.b02:$(TARGET_COPY_OUT_VENDOR)/firmware/ipa_fws.b02 \
