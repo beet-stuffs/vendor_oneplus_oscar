@@ -4,6 +4,7 @@
 
 soong_namespace {
     imports: [
+        "device/oneplus/oscar",
         "hardware/oplus",
         "vendor/oneplus/sm6375-common",
         "hardware/qcom-caf/sm8350",
@@ -9688,6 +9689,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/libarcsoft_low_light_hdr_for_neon.so",
             ],
             shared_libs: [
+                "libshim_arcsoft_llhdr",
                 "libOpenCL",
                 "libmpbase",
                 "liblog",
